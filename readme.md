@@ -1,8 +1,5 @@
 # 📱 Tela de Login 
 
-Uma página de login simples, construída com o objetivo de praticar os fundamentos do desenvolvimento web front-end.
-
----
 
 ## 🚀 Tecnologias Utilizadas
 
