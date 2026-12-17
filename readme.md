@@ -12,7 +12,7 @@ Interface de autenticação responsiva desenvolvida como primeiro projeto práti
 ## 📸 Como visualizar o projeto?
 
 O projeto possui deploy ativo e pode ser acessado diretamente pelo navegador:  
-🔗 [Acesse a Tela de Login](https://github.io)
+🔗 [Acesse a Tela de Login](https://juliolimafpo.github.io/tela-de-login/)
 
 ---
 
